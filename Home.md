@@ -16,4 +16,4 @@ schedule.org gets exported to schedule.html, which is manually edited to create 
 I do this because it's convenient to edit schedule.org in Emacs org-mode.
 jQuery is used to apply yellow and red shading to certain rows.
 
-_layouts/default.html contains JavaScript to load mathjax and define TeX macros.  It should be possible to define the latter in the markdown file, but somehow kramdown is messing it up.
+`_layouts/default.html` contains JavaScript to load mathjax and define TeX macros.  It should be possible to define the latter in the markdown file, but somehow kramdown is messing it up.
